@@ -38,5 +38,10 @@
         /// exist (Firefox) or the "offscreen" permission is missing.
         /// </summary>
         public Offscreen? Offscreen => JSRef!.Get<Offscreen?>("offscreen");
+        /// <summary>
+        /// Check, request (during a user gesture) and give up optional permissions. Not available in content scripts
+        /// (null there).
+        /// </summary>
+        public Permissions? Permissions => JSRef!.Get<Permissions?>("permissions");
     }
 }
